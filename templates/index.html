@@ -1,0 +1,73 @@
+<!-- 
+    Project: WhatsApp Chatbot
+    Author: RSK World
+    Year: 2026
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Chatbot 2.0 - RSK World</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>RSK World <span style="color: var(--accent-color);">AI</span></h1>
+            <span class="status-badge">System Online | v2.5.26</span>
+        </div>
+        <a href="/admin" class="admin-link"><i class="fas fa-lock"></i> Admin Dashboard</a>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>Next-Gen WhatsApp Business Chatbot</h2>
+            <p>Scan to chat or click the button below to experience the future.</p>
+
+            <!-- Generated QR Code for standard WhatsApp API link -->
+            <div class="qr-section">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://wa.me/919330539277"
+                    alt="Scan to Chat">
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h3><i class="fas fa-chart-line"></i> Live Analytics</h3>
+                    <p>Real-time sentiment tracking dashboard.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Urgency Detect</h3>
+                    <p>Auto-flags 'broken' or 'emergency' messages.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><i class="fas fa-laugh"></i> Personality</h3>
+                    <p>Now tells jokes and has a dynamic personality.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><i class="fas fa-database"></i> JSON Persistence</h3>
+                    <p>Saves bookings and logs to file system.</p>
+                </div>
+            </div>
+
+            <a href="https://wa.me/919330539277" class="btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> Start Demo
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 RSK World. All rights reserved.<br>
+            Designed by <strong>RSK World Dev Team</strong><br>
+            <a href="mailto:info@rskworld.com">info@rskworld.com</a> | <a href="https://rskworld.in"
+                target="_blank">rskworld.in</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
